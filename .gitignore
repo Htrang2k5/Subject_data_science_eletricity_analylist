@@ -1,0 +1,19 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local datasets and large generated files
+Data_electricity/
+time_series_60min_singleindex.csv
+archive.zip
+
+# Generated plots
+residuals_plot.png
